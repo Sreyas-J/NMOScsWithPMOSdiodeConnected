@@ -1,0 +1,21 @@
+Circuit: * C:\Users\DELL\OneDriveiiitb\Desktop\IIITB\7thSem\ACMOS\Ass1\Draft2.asc
+
+Warning: toxe, toxp and dtox all given and toxe != toxp + dtox; dtox ignored.
+
+Date: Sat Aug 30 22:15:28 2025
+Total elapsed time: 0.054 seconds.
+
+tnom = 27
+temp = 27
+method = trap
+totiter = 17
+traniter = 0
+tranpoints = 0
+accept = 0
+rejected = 0
+matrix size = 10
+fillins = 0
+solver = Normal
+Avg thread counts: 12.0/0.0/12.0/12.0
+Matrix Compiler1: 508 bytes object code size
+Matrix Compiler2: 956 bytes object code size

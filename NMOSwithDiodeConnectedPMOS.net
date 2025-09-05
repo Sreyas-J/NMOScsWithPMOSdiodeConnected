@@ -1,0 +1,15 @@
+* C:\Users\DELL\OneDriveiiitb\Desktop\IIITB\7thSem\ACMOS\Ass1\NMOSwithDiodeConnectedPMOS.asc
+V1 Vdd 0 1.2
+V2 Vin 0 SINE(0.55 0.001 1k)
+M1 Vout Vin 0 0 NMOS l=360n w=1800n
+M2 Vout Vout Vdd Vdd PMOS l=180n w=360n
+.model NMOS NMOS
+.model PMOS PMOS
+.lib C:\Users\DELL\AppData\Local\LTspice\lib\cmp\standard.mos
+.include C:\Users\DELL\OneDriveiiitb\Desktop\IIITB\7thSem\ACMOS\Ass1\p045\p045_cmos_models_tt.inc
+;.ac dec 101 1 1G
+;.op
+.tran 0 0.1 0 0.001
+;dc V2 0.45 0.65 0.001
+.backanno
+.end
